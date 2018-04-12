@@ -29,7 +29,6 @@ The officer application link can be found in `_data/applications/general.yml`. F
 Conference flyers are located in the `flyers` directory. Visitors access the flyer by visiting aisutd.org/conf.
 
 ## Home page photos
-You can update the carousel photos on the home page in `img/featured`. 
-
+You can update the carousel pictures on the home page by modifying `_includes/carousel.html`, and adding/removing pictures in the `img/featured` directory.
 
 To update the re-direct link, you can modify `_pages/conf.md` with the appropriate pdf link.
